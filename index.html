@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HushSpend — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f5f2eb;
+      color: #141414;
+      line-height: 1.65;
+      margin: 0;
+      padding: 32px 20px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 2px solid #141414;
+      border-radius: 14px;
+      padding: 32px 28px;
+      box-shadow: 5px 5px 0 #141414;
+    }
+    .badge {
+      display: inline-block;
+      background: #c8f135;
+      border: 1.5px solid #141414;
+      border-radius: 999px;
+      padding: 3px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    h1 { margin: 12px 0 4px; font-size: 30px; }
+    h2 { margin-top: 26px; font-size: 18px; border-bottom: 1.5px dashed #c8c3b6; padding-bottom: 4px; }
+    .meta { color: #555; font-size: 14px; margin-bottom: 20px; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1.5px solid #141414; font-size: 13px; color: #555; }
+    a { color: #141414; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% OFFLINE · ZERO INTERNET PERMISSION</span>
+    <h1>HushSpend Privacy Policy</h1>
+    <p class="meta">Effective Date: December 26, 2026 &middot; Developer: Chaitanya Bhaskar Chalapaka &middot; Package: <code>io.github.chaitanyabhaskar.hushspend</code></p>
+
+    <h2>1. Zero Network Access</h2>
+    <p>HushSpend v1 does <strong>not</strong> declare <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, or <code>AD_ID</code> permissions. They are explicitly stripped at build time. Your financial data cannot leave your device via the app.</p>
+
+    <h2>2. Data Collected or Shared</h2>
+    <ul>
+      <li><strong>Data collected by developer:</strong> None.</li>
+      <li><strong>Data shared with third parties:</strong> None.</li>
+      <li><strong>Ads, analytics, telemetry, or servers:</strong> None.</li>
+    </ul>
+
+    <h2>3. SMS Access (<code>RECEIVE_SMS</code> / <code>READ_SMS</code>)</h2>
+    <p>SMS access is used solely on-device to parse verified banking, card, and UPI alerts into spending insights. Before prompting for permission, HushSpend shows a prominent disclosure requiring explicit consent. On first setup, HushSpend optionally scans only the current running month/billing cycle once; older months are never read, and tracking is strictly forward-only thereafter.</p>
+    <p>OTPs, personal chats, loan offers, fake-credit scams, and promotional texts are discarded immediately in memory. <strong>Zero raw SMS bodies are stored</strong> — only structured transaction fields (amount, currency, timestamp, type, instrument, masked last-4 digits, merchant label, and hashed deduplication fingerprints).</p>
+
+    <h2>4. Local Security &amp; Exports</h2>
+    <p>All records reside in an encrypted local SQLCipher database protected by Android Keystore (AES-256-GCM). OS cloud auto-backup is disabled (<code>allowBackup="false"</code>). Manual PDF, CSV, and password-encrypted <code>.ese.bak</code> backups (PBKDF2-SHA256 310k + AES-256-GCM + GZIP) are saved only where you choose on-device.</p>
+
+    <h2>5. Deletion &amp; Contact</h2>
+    <p>You may delete individual entries, clear the current billing cycle, pause SMS tracking, or permanently wipe all local data anytime inside <strong>Settings &rarr; Data Control</strong>. Uninstalling the app also deletes all local data.</p>
+    <p>Questions or support: <a href="https://github.com/chaitanyabhaskar/hushspend-privacy/issues">GitHub Issues</a>.</p>
+
+    <footer>&copy; 2026 Chaitanya Bhaskar Chalapaka. All rights reserved.</footer>
+  </main>
+</body>
+</html>
