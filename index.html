@@ -62,8 +62,12 @@
     <h2>4. Local Security &amp; Exports</h2>
     <p>All records reside in an encrypted local SQLCipher database protected by Android Keystore (AES-256-GCM). OS cloud auto-backup is disabled (<code>allowBackup="false"</code>). Manual PDF, CSV, and password-encrypted <code>.ese.bak</code> backups (PBKDF2-SHA256 310k + AES-256-GCM + GZIP) are saved only where you choose on-device.</p>
 
-    <h2>5. Deletion &amp; Contact</h2>
-    <p>You may delete individual entries, clear the current billing cycle, pause SMS tracking, or permanently wipe all local data anytime inside <strong>Settings &rarr; Data Control</strong>. Uninstalling the app also deletes all local data.</p>
+    <h2>5. Voluntary &ldquo;Improve Experience&rdquo; Reports (External Web Page)</h2>
+    <p>When you tap <strong>Improve Experience</strong> in the app, HushSpend opens our separate <a href="./report.html">Report &amp; Feedback page</a> in your device&rsquo;s web browser. The Android app attaches <strong>zero SMS, account, or financial data automatically</strong> (only optional non-sensitive app version/skin metadata).</p>
+    <p>If you voluntarily choose to submit a redacted screenshot, redacted message body, comments, or optional reply email on that page, it is sent over HTTPS and stored in a <strong>private, access-restricted database and private object bucket</strong> (never public GitHub Issues). Image metadata (EXIF/GPS) is stripped before storage. Submissions are used solely to fix parsing templates or improve the app and are <strong>automatically deleted within 30 days</strong>.</p>
+
+    <h2>6. Deletion &amp; Contact</h2>
+    <p>You may delete individual entries, clear the current billing cycle, pause SMS tracking, or permanently wipe all local data anytime inside <strong>Settings &rarr; Data Control</strong>. Uninstalling the app also deletes all local data. To request early deletion of a voluntary web report, mention your Ticket ID via <a href="https://github.com/chaitanyabhaskar/hushspend-privacy/issues">GitHub Issues</a> (never post bank screenshots or SMS bodies publicly).</p>
     <p>Questions or support: <a href="https://github.com/chaitanyabhaskar/hushspend-privacy/issues">GitHub Issues</a>.</p>
 
     <footer>&copy; 2026 Chaitanya Bhaskar Chalapaka. All rights reserved.</footer>
